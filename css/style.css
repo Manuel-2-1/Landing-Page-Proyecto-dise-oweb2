@@ -1,0 +1,841 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+:root{
+
+    --bg-color:#ece7e3;
+
+    --brown:#7a5d47;
+
+    --light-brown:#c6bbb0;
+
+    --text:#1e1e1e;
+
+    --white:#ffffff;
+
+}
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:var(--bg-color);
+
+    font-family:'Manrope', sans-serif;
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+
+    font-family:'Urbanist', sans-serif;
+
+    font-weight:500;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+section{
+
+    padding:100px 0;
+
+}
+
+
+
+.header{
+
+    background:var(--brown);
+
+    padding:18px 0;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+}
+
+.navbar-brand img{
+
+    width:140px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:30px;
+
+    font-weight:600;
+
+    font-size:16px;
+
+}
+
+.nav-link:hover{
+
+    opacity:.8;
+
+}
+
+
+
+.hero{
+
+    padding-top:70px;
+
+}
+
+.hero-img{
+
+    border-radius:20px;
+
+}
+
+.hero-content{
+
+    padding-left:60px;
+
+}
+
+.hero-content h1{
+
+    font-size:68px;
+
+    line-height:1.05;
+
+    margin-bottom:30px;
+
+}
+
+.hero-content p{
+
+    font-size:19px;
+
+    line-height:1.9;
+
+    max-width:520px;
+
+    margin-bottom:35px;
+
+}
+
+.hero-btn{
+
+    background:var(--light-brown);
+
+    color:var(--text);
+
+    padding:16px 42px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.hero-btn:hover{
+
+    background:var(--brown);
+
+    color:white;
+
+}
+
+
+
+.products{
+
+    padding-top:30px;
+
+}
+
+.section-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    font-size:58px;
+
+}
+
+.section-title a{
+
+    color:var(--brown);
+
+    font-size:24px;
+
+    font-weight:500;
+
+}
+
+.product-card{
+
+    text-align:center;
+
+}
+
+.product-card img{
+
+    background:#d7cec7;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    height:330px;
+
+    width:100%;
+
+    object-fit:contain;
+
+}
+
+.product-card h3{
+
+    background:#c8beb5;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    margin-top:20px;
+
+    font-size:24px;
+
+}
+
+
+
+
+.promo-banner{
+
+    padding-top:50px;
+
+}
+
+.promo-img{
+
+    border-radius:35px;
+
+    width:100%;
+
+}
+
+.promo-content{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.promo-content h2{
+
+    font-size:42px;
+
+    line-height:1.5;
+
+    margin-bottom:35px;
+
+}
+
+.promo-btn{
+
+    background:#c6bbb0;
+
+    color:#111;
+
+    padding:18px 70px;
+
+    border-radius:12px;
+
+    font-size:30px;
+
+    font-family:'Urbanist', sans-serif;
+
+}
+
+.promo-btn:hover{
+
+    background:var(--brown);
+
+    color:white;
+
+}
+
+
+
+.skincare-section{
+
+    padding:120px 0;
+
+}
+
+.skincare-content h2{
+
+    font-size:72px;
+
+    margin-bottom:25px;
+
+}
+
+.skincare-content p{
+
+    font-size:24px;
+
+    line-height:1.7;
+
+    max-width:500px;
+
+    margin-bottom:35px;
+
+}
+
+.skincare-btn{
+
+    background:#d6d0cb;
+
+    color:#111;
+
+    padding:15px 45px;
+
+    border-radius:12px;
+
+    font-size:20px;
+
+}
+
+.skincare-btn:hover{
+
+    background:var(--brown);
+
+    color:white;
+
+}
+
+.skincare-img{
+
+    max-width:550px;
+
+}
+
+
+
+.gallery-section{
+
+    padding-top:0;
+
+}
+
+.gallery-img{
+
+    width:100%;
+
+    height:520px;
+
+    object-fit:cover;
+
+}
+
+.gallery-title{
+
+    padding:70px 50px;
+
+}
+
+.gallery-title h2{
+
+    font-size:82px;
+
+    max-width:950px;
+
+    line-height:1.1;
+
+}
+
+
+
+.newsletter{
+
+    padding:100px 0 80px;
+
+}
+
+.newsletter-wrapper{
+
+    border-top:1px solid #cfc5bd;
+
+    border-bottom:1px solid #cfc5bd;
+
+    padding:80px 0;
+
+}
+
+.newsletter-info h2{
+
+    font-size:78px;
+
+    line-height:1;
+
+    color:var(--brown);
+
+    margin-bottom:35px;
+
+}
+
+.newsletter-info p{
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    max-width:380px;
+
+}
+
+
+
+.newsletter-form{
+
+    padding-left:40px;
+
+}
+
+.input-group-custom{
+
+    display:flex;
+
+    align-items:center;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:30px;
+
+}
+
+.input-group-custom input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:white;
+
+    padding:26px 25px;
+
+    font-size:18px;
+
+    color:#333;
+
+}
+
+.input-group-custom button{
+
+    border:none;
+
+    background:#c6bbb0;
+
+    min-width:170px;
+
+    height:78px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.input-group-custom button:hover{
+
+    background:var(--brown);
+
+    color:white;
+
+}
+
+.newsletter-form span{
+
+    display:block;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    color:#777;
+
+    max-width:650px;
+
+}
+
+
+.footer{
+
+    padding:80px 0 40px;
+
+}
+
+.footer-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:80px;
+
+    margin-bottom:70px;
+
+}
+
+.footer-logo img{
+
+    width:220px;
+
+}
+
+.footer-links{
+
+    display:flex;
+
+    gap:100px;
+
+}
+
+.footer-links h4{
+
+    color:var(--brown);
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+}
+
+.footer-links li{
+
+    margin-bottom:18px;
+
+}
+
+.footer-links a{
+
+    color:var(--brown);
+
+    font-size:18px;
+
+}
+
+
+
+.footer-social{
+
+    margin-bottom:40px;
+
+}
+
+.footer-social a{
+
+    width:48px;
+
+    height:48px;
+
+    border:2px solid var(--brown);
+
+    border-radius:50%;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:var(--brown);
+
+    margin-right:15px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.footer-social a:hover{
+
+    background:var(--brown);
+
+    color:white;
+
+}
+
+
+
+.footer-bottom{
+
+    border-top:1px solid #cfc5bd;
+
+    padding-top:30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.footer-bottom p{
+
+    margin:0;
+
+}
+
+.footer-bottom div a{
+
+    color:var(--brown);
+
+    margin-left:25px;
+
+}
+
+
+
+@media(max-width:991px){
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+    .hero-content{
+
+        padding-left:0;
+
+        text-align:center;
+
+        margin-top:50px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:48px;
+
+    }
+
+    .hero-content p{
+
+        max-width:100%;
+
+    }
+
+    .section-title{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        text-align:center;
+
+    }
+
+    .section-title h2{
+
+        font-size:42px;
+
+    }
+
+    .promo-content h2{
+
+        font-size:30px;
+
+    }
+
+    .skincare-content{
+
+        text-align:center;
+
+        margin-bottom:50px;
+
+    }
+
+    .skincare-content h2{
+
+        font-size:48px;
+
+    }
+
+    .skincare-content p{
+
+        font-size:20px;
+
+        max-width:100%;
+
+    }
+
+    .gallery-title{
+
+        text-align:center;
+
+        padding:50px 20px;
+
+    }
+
+    .gallery-title h2{
+
+        font-size:46px;
+
+    }
+
+    .newsletter-info{
+
+        text-align:center;
+
+        margin-bottom:50px;
+
+    }
+
+    .newsletter-info h2{
+
+        font-size:52px;
+
+    }
+
+    .newsletter-info p{
+
+        max-width:100%;
+
+    }
+
+    .newsletter-form{
+
+        padding-left:0;
+
+    }
+
+    .input-group-custom{
+
+        flex-direction:column;
+
+        border-radius:20px;
+
+    }
+
+    .input-group-custom input{
+
+        width:100%;
+
+    }
+
+    .input-group-custom button{
+
+        width:100%;
+
+        border-radius:0;
+
+    }
+
+    .footer-top{
+
+        flex-direction:column;
+
+    }
+
+    .footer-links{
+
+        flex-direction:column;
+
+        gap:50px;
+
+    }
+
+    .footer-bottom{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+.skincare{
+    width: 1920;
+    height: auto;
+}
+
+.lab{
+    width: 960px;
+    height: auto;
+}
+
+.labi{
+    width: 960px;
+    height: 1180px;
+}
+
+.sr{
+    margin-left: 75px;
+    width: 1370px;
+    height: auto;
+}
